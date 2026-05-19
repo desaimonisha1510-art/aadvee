@@ -6,7 +6,7 @@ return (
 initial={{ y: -100 }}
 animate={{ y: 0 }}
 transition={{ duration: 0.8 }}
-className='fixed top-0 left-0 w-full z-50 bg-black/60 backdrop-blur-xl
+className='fixed top-0 left-0 w-full z-50 bg-[#008080]/70 backdrop-blur-xl
 border-b border-white/10'
 >
 <div className='max-w-7xl mx-auto flex items-center justify-between px-6
@@ -17,16 +17,16 @@ AADVEE
 </h1>
 </Link>
 <div className='flex gap-8 text-sm uppercase tracking-wider text-white'>
-<Link className='hover:text-teal-400 transition' to='/'>
+<Link className='hover:text-white transition' to='/'>
 Home
 </Link>
-<Link className='hover:text-teal-400 transition' to='/products'>
+<Link className='hover:text-white transition' to='/products'>
 Products
 </Link>
-<Link className='hover:text-teal-400 transition' to='/about'>
+<Link className='hover:text-white transition' to='/about'>
 About
 </Link>
-<Link className='hover:text-teal-400 transition' to='/contact'>
+<Link className='hover:text-white transition' to='/contact'>
 Contact
 </Link>
 </div>
